@@ -84,7 +84,7 @@ Do NOT close or modify any parent issue.
 
 <issue-template>
 
-## Parent
+## Parent (optional)
 
 The parent issue's title followed by its reference on the tracker.
 
