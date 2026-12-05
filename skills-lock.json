@@ -36,8 +36,8 @@
       "sourceType": "github"
     },
     "ask-matt": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "7ff2383b40fe9d8f3e753d267d964fb2b44d120a948fd2a57c3b26ddfc318370",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "516f7650d0077f3f473aa21f3cdda6d7525c06c1163dfd7ce152405a8bac52e5",
       "skillPath": "skills/engineering/ask-matt/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -92,8 +92,8 @@
       "sourceType": "github"
     },
     "domain-modeling": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "computedHash": "ac7f5e4da794edf7939deeef09bce56c3e5d24de32d63c04eea2b8adb8b05880",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "0309daaa3e5520b6a1d9c8496bb20284c478748148910730294311ee5690e364",
       "skillPath": "skills/engineering/domain-modeling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -134,8 +134,8 @@
       "sourceType": "github"
     },
     "grilling": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "485451958784497cd4c4dbea13cb5bbb579da58fac0d0e45f3bcb310fab68ac7",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "2ec305e94fd9cc7fb73af2d068c70ab9afe7f9a90d5a0dfb982b00a8f8f350a3",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -148,15 +148,15 @@
       "sourceType": "github"
     },
     "implement": {
-      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
-      "computedHash": "43dc4210365127ca186694fea36940df3dd4d185a39c2b7eea8b1eeb9d730be6",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "317f803d6c930c75f90f332c17fa841f6484b1b4e7b533c3a18bb04e4ce488bc",
       "skillPath": "skills/engineering/implement/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
     "implement-spec": {
-      "commit": "58af1d77d729302e277e034758973e42561a63f8",
-      "computedHash": "c35f9964da41d3070eec9340e89e6d0f7fde1622b132011f13b4e0a00d8652c6",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "37a7a6bbb557ebdfebd92682f00b5a3d24841e1bb77baec043aefece9f9a7dfa",
       "skillPath": "skills/engineering/implement-spec/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -169,8 +169,8 @@
       "sourceType": "github"
     },
     "improve-codebase-architecture": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "f0820b18426a7d9a6c823a890988ba0ac70bf0fd596d30d7ef07c88558728c23",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "5d69191136d3a0d622ff3a4a07dfa96ec286326380946b8a5e335d5cb6f6b8bc",
       "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -211,8 +211,8 @@
       "sourceType": "github"
     },
     "prototype": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "1e3ba2202a5b77b8aa50bc4447432331d6e42590e53ec0935689662cfed199ca",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "3401d13909707b567ebffae8759651699929ab1a4a771b71a2de9730712c6361",
       "skillPath": "skills/engineering/prototype/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -225,8 +225,8 @@
       "sourceType": "github"
     },
     "retro": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "e260aefb7b75b3548a3ee9883afbf8808e521f2e86feec92399617894f83b7c2",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "b8a9784599cae6ee8fcb214ae02ed857a1b36503ea1bc82bbe9fd8c149a87aaf",
       "skillPath": "skills/engineering/retro/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -246,8 +246,8 @@
       "sourceType": "github"
     },
     "setup-matt-pocock-skills": {
-      "commit": "58af1d77d729302e277e034758973e42561a63f8",
-      "computedHash": "6bfc6a6ac60adab77998796f1a7acd920d372101f67592e957d03160378f8e5a",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "0d2b7c2a7568994b4243ed68a3c00e21997fe961907830a8a3a22e6dfa7b1a23",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -351,8 +351,8 @@
       "sourceType": "github"
     },
     "wayfinder": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "bd82983c105881f6cb0c15e5d029c0d5fca756939b69eebe94e49003069a276f",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "1759f6f809537f973152b04fef4f4391fae0cf488051426af68c247e1a7f3e11",
       "skillPath": "skills/engineering/wayfinder/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
@@ -365,8 +365,8 @@
       "sourceType": "github"
     },
     "wizard": {
-      "commit": "5863806dd4e15c63174bee4e7515a4256792ecfa",
-      "computedHash": "806f7f7461824054ffaf3344e1e56e5e8a42344e22bdf8d22c6a8117eb9b1c38",
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "computedHash": "08ebb4c1058bfc03cf75cce43c11291868d73c2b2371eaebed219d8ce45acd57",
       "skillPath": "skills/engineering/wizard/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
