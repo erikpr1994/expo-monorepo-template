@@ -43,8 +43,8 @@
       "sourceType": "github"
     },
     "break-ui": {
-      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
-      "computedHash": "4ce1a737ed6910504c4288d89229c1c55e2d14ee0928fa64f872bace1498a04f",
+      "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
+      "computedHash": "90992bd71726c52f6c5e06291c8784c13e52f048519b82666fe1350b6b233767",
       "skillPath": "skills/break-ui/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github"
@@ -162,8 +162,8 @@
       "sourceType": "github"
     },
     "improve-animations": {
-      "commit": "8660acef2380863cd8a6f40febd208e4f396d0d2",
-      "computedHash": "5fb3007c566b8cb3cae7b1e4a03e359f7773a52a281d018f598d95cdbb0d5a35",
+      "commit": "2f93ed7588b98677c9c7906ff60f9691dc4dd50a",
+      "computedHash": "3a6263db7692f53f1718bc95e68cedbcd11dabf0f74aca07da1031d5ea204a93",
       "skillPath": "skills/improve-animations/SKILL.md",
       "source": "emilkowalski/skills",
       "sourceType": "github"
@@ -246,8 +246,8 @@
       "sourceType": "github"
     },
     "setup-matt-pocock-skills": {
-      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
-      "computedHash": "51a3ffdded8e68675ab49ea3d14079b73d1d9f7c0a3ba553d290d3ca05e8d415",
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "computedHash": "aaebb918fccc4e490ccae386dfd35e9eb6064b803ca49143b03f8117dc657244",
       "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
