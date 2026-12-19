@@ -365,8 +365,8 @@
       "sourceType": "github"
     },
     "wizard": {
-      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
-      "computedHash": "08ebb4c1058bfc03cf75cce43c11291868d73c2b2371eaebed219d8ce45acd57",
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "computedHash": "54d1fd71fbe6492a4c9ad929804cbccb4ba26564229b47d5b29e321513aced41",
       "skillPath": "skills/engineering/wizard/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github"
